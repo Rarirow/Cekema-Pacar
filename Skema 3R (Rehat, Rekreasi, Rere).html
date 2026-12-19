@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Skema 3R (Rehat, Rekreasi, Rere)</title>
+<meta name="claude:search" content="Jadwal lucu dan interaktif untuk 21 sampai 23 Desember 2026 bernama Skema 3R: Rehat, Rekreasi, Rere. Isinya rundown ujian, jalan ke TSM, makan, tidur, dan ketemu pacar. Tampilan ala stiker warna permen, bisa dicentang dan difilter per R.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff1f6;--ink:#3a1f3d;--card:#ffffff;--line:#3a1f3d;--rehat:#bfe3ff;--rekreasi:#ffe27a;--rere:#ffb3cf;--wajib:#d9ccff;--muted:#7a5a7e;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#241528;--ink:#ffeaf3;--card:#35203a;--line:#ffeaf3;--rehat:#3f6e9a;--rekreasi:#a98a1c;--rere:#b0457a;--wajib:#6a56a8;--muted:#cfa9d3}}
+:root[data-theme="dark"]{--bg:#241528;--ink:#ffeaf3;--card:#35203a;--line:#ffeaf3;--rehat:#3f6e9a;--rekreasi:#a98a1c;--rere:#b0457a;--wajib:#6a56a8;--muted:#cfa9d3}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Fredoka,"Trebuchet MS",sans-serif;line-height:1.5;background-image:radial-gradient(var(--rere) 1.5px,transparent 1.5px);background-size:26px 26px;background-attachment:fixed}
+main{max-width:640px;margin:0 auto;padding:20px 16px 64px}
+.hero{background:var(--card);border:3px solid var(--line);border-radius:28px;padding:22px 20px;box-shadow:6px 6px 0 var(--line);text-align:center;transform:rotate(-1deg)}
+.hero small{font-family:Caveat,cursive;font-size:1.5rem;color:var(--muted)}
+h1{margin:4px 0 10px;font-size:clamp(2rem,9vw,3rem);line-height:1.05;font-weight:700}
+.rs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.pill{border:2.5px solid var(--line);border-radius:99px;padding:3px 14px;font-weight:600;font-size:.95rem}
+.p-rehat{background:var(--rehat)}.p-rekreasi{background:var(--rekreasi)}.p-rere{background:var(--rere)}.p-wajib{background:var(--wajib)}
+.bar{margin:22px 0 6px;border:3px solid var(--line);border-radius:99px;height:26px;background:var(--card);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--rere);transition:width .4s}
+#msg{font-family:Caveat,cursive;font-size:1.4rem;text-align:center;margin:0 0 14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:8px}
+.chip{font:inherit;color:var(--ink);cursor:pointer;border:2.5px solid var(--line);border-radius:99px;padding:5px 14px;background:var(--card);font-weight:600}
+.chip[aria-pressed="true"]{box-shadow:3px 3px 0 var(--line);transform:translate(-1px,-1px)}
+.chip:focus-visible,.item:focus-visible{outline:3px dashed var(--ink);outline-offset:3px}
+h2{font-size:1.7rem;margin:34px 0 4px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+h2 span{font-family:Caveat,cursive;font-size:1.35rem;font-weight:600;color:var(--muted)}
+.list{display:grid;gap:12px;margin-top:12px}
+.item{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;background:var(--card);border:3px solid var(--line);border-radius:20px;padding:12px 14px;box-shadow:4px 4px 0 var(--line);transition:transform .15s,box-shadow .15s}
+.item:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--line)}
+.item .emo{font-size:1.9rem;grid-row:span 2;align-self:center}
+.time{font-weight:700;font-size:.95rem;color:var(--muted)}
+.what{font-size:1.15rem;font-weight:600}
+.note{grid-column:2;font-family:Caveat,cursive;font-size:1.3rem;line-height:1.15;color:var(--muted)}
+.tag{display:inline-block;border:2px solid var(--line);border-radius:99px;padding:0 9px;font-size:.78rem;margin-left:6px;vertical-align:middle;color:#3a1f3d}
+.item.done .what{text-decoration:line-through;text-decoration-thickness:3px}
+.item.done{opacity:.6}
+.item.done::after{content:"SELESAI";grid-column:2;justify-self:start;font-size:.8rem;font-weight:700;color:var(--ink);border:2px solid var(--line);border-radius:8px;padding:0 8px;transform:rotate(-4deg);background:var(--rekreasi)}
+.last{margin-top:34px;text-align:center;border:3px dashed var(--line);border-radius:24px;padding:20px;background:var(--card)}
+.last b{font-size:1.6rem}
+.last p{font-family:Caveat,cursive;font-size:1.5rem;margin:6px 0 0}
+footer{text-align:center;margin-top:28px;color:var(--muted);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<header class="hero">
+<small>Skema bareng pacarku</small>
+<h1>Skema 3R (Rehat, Rekreasi, Rere) 💗</h1>
+<div>Edisi 21 sampai 23 Desember 2026. Ujian cuma selingan.</div>
+<div class="rs"><span class="pill p-rehat">Rehat 😴</span><span class="pill p-rekreasi">Rekreasi 🛍️</span><span class="pill p-rere">Rere 💕</span></div>
+</header>
+
+<div class="bar" aria-hidden="true"><i id="fill"></i></div>
+<p id="msg" aria-live="polite"></p>
+<div class="chips" id="chips"></div>
+<div id="days"></div>
+
+<section class="last">
+<b>23/12/26 🏖️</b>
+<p>Kulap???? Masih rahasia, nanti kita putuskan bareng ya.</p>
+</section>
+<footer>Ketuk kartu untuk mencentang. Selamat menjalankan skema!</footer>
+</main>
+
+<script>
+var T={rehat:["Rehat","p-rehat"],rekreasi:["Rekreasi","p-rekreasi"],rere:["Rere","p-rere"],wajib:["Wajib dulu","p-wajib"]};
+var D=[
+{d:"21/12/26",n:"Senin, hari pembuka",it:[
+["07.00-09.00","Ujian","wajib","📝","Fokus dulu, pacaran belakangan."],
+["10.00-11.00","Ketemu Pacarkuuu","rere","🥰","Gas tanpa ragu."],
+["11.00-12.00","Ke TSM","rekreasi","🚗","Perjalanan menuju surga dunia."],
+["12.00-15.00","Melakukan apapun itu di TSM","rekreasi","🛍️","Agenda resmi: bebas. Dompet harap sabar."],
+["12.00-15.00","Mam cuciii","rekreasi","🍜","Sambil lewat, perut wajib diurus."],
+["15.00-16.00","Balik basecamp, sekalian beli jasuke","rehat","🌽","Jagung susu keju, penutup yang adil."],
+["16.00-19.00/20.00","Bobo","rehat","😴","Isi ulang baterai sosial."],
+["20.00-21.00","Siap2 cekema malam","rehat","🪞","Bersiap, jangan lupa wangi."],
+["21.00-22.00","Ke Mam ketan kecukaan pacarkuuu","rere","🍡","Misi: bikin dia senang lewat ketan."],
+["22.00-02.00","Ngober malam","rere","🌙","Topik bebas, jam tidur dilupakan."],
+["02.00-03.00","Balik basecamp","rehat","🛵","Pulang dengan hati penuh."]]},
+{d:"22/12/26",n:"Selasa, hari kedua",it:[
+["03.00-07.00","Bobo","rehat","🛌","Empat jam tidur, bismillah."],
+["07.00-09.00","Ujian","wajib","📝","Tetap semangat, kamu bisa."],
+["09.00-10.00","Balik pares","rekreasi","🍲","Pulang sambil mampir yang hangat."],
+["10.00-12.00","(mam???)","rekreasi","🤔","Masih diundi. Tanda tanya itu sah."],
+["12.30-13.10","Presentasi matkul bodo","wajib","🎤","Empat puluh menit paling serius hari ini."],
+["13.10-14.00","Ketemu pacarkuuu","rere","💞","Lega, lalu langsung bertemu."],
+["14.00-16.00","Mam oharanggg","rekreasi","🍽️","Makan besar tahap pertama."],
+["16.00-17.00","Mam picangggg","rekreasi","🥢","Makan besar tahap kedua. Kuat!"],
+["17.00-17.30","Balik basecamp","rehat","🏠","Mendarat dengan selamat."],
+["18.00-00.00","Boboooo","rehat","💤","Enam jam penuh, tanpa gangguan."],
+["00.00-???","Cucu murniii wehhh","rehat","🛁","Sampai kapan? Tergantung mood."]]}
+];
+var f="semua",total=0,done=0;
+var days=document.getElementById("days");
+D.forEach(function(g){
+var h=document.createElement("h2");h.innerHTML=g.d+" <span>"+g.n+"</span>";days.appendChild(h);
+var l=document.createElement("div");l.className="list";
+g.it.forEach(function(x){
+var b=document.createElement("button");b.className="item";b.type="button";b.dataset.r=x[2];b.setAttribute("aria-pressed","false");
+b.innerHTML='<span class="emo">'+x[3]+'</span><span><span class="time">'+x[0]+'</span><br><span class="what">'+x[1]+'</span><span class="tag '+T[x[2]][1]+'">'+T[x[2]][0]+'</span></span><span class="note">'+x[4]+'</span>';
+b.onclick=function(){b.classList.toggle("done");b.setAttribute("aria-pressed",b.classList.contains("done"));upd()};
+l.appendChild(b);total++});
+days.appendChild(l)});
+var cs=document.getElementById("chips");
+[["semua","Semua"],["rehat","Rehat 😴"],["rekreasi","Rekreasi 🛍️"],["rere","Rere 💕"]].forEach(function(c){
+var b=document.createElement("button");b.className="chip";b.type="button";b.textContent=c[1];b.setAttribute("aria-pressed",c[0]=="semua");
+b.onclick=function(){f=c[0];[].forEach.call(cs.children,function(e){e.setAttribute("aria-pressed","false")});b.setAttribute("aria-pressed","true");
+[].forEach.call(document.querySelectorAll(".item"),function(i){i.style.display=(f=="semua"||i.dataset.r==f)?"":"none"})};
+cs.appendChild(b)});
+var M=["Belum mulai. Pemanasan dulu, yuk.","Skema berjalan. Jangan lupa minum.","Sudah seperempat jalan. Aman terkendali.","Hampir separuh. Perut aman?","Setengah skema lewat. Tim Rere solid.","Tinggal sedikit lagi. Tahan, jangan ngantuk.","Final lap. Siap menuju kulap?","Skema 3R tuntas. Kalian luar biasa 💗"];
+function upd(){done=document.querySelectorAll(".item.done").length;var p=done/total;
+document.getElementById("fill").style.width=(p*100)+"%";
+document.getElementById("msg").textContent=done+" dari "+total+" agenda. "+M[Math.min(7,Math.floor(p*7.99))]}
+upd();
+</script>
+</body>
+</html>
